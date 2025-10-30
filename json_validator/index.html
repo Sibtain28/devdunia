@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>JSON Validator • DevDunia</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <h1>JSON Validator & Prettifier</h1>
+
+    <div class="controls">
+      <textarea id="input" placeholder="Paste JSON here..." spellcheck="false"></textarea>
+
+      <div class="actions">
+        <button id="validateBtn">Validate & Prettify</button>
+        <button id="minifyBtn">Minify</button>
+        <button id="copyBtn">Copy Result</button>
+        <button id="clearBtn" class="muted">Clear</button>
+      </div>
+    </div>
+
+    <section class="output">
+      <h2>Result</h2>
+      <pre id="result" aria-live="polite"></pre>
+    </section>
+
+    <footer>
+      <small>Built for DevDunia • Privacy-first — no network requests</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
